@@ -24,7 +24,7 @@ python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-Activate the virtual environment before installing or running the above commands; for Windows PowerShell, use `.\.venv\Scripts\Activate.ps1`. Python 3.12 is the recommended initial cloud validation environment. Dependency ranges will be pinned after a successful compatibility test.
+Activate the virtual environment before installing or running the above commands; for Windows PowerShell, use `.\.venv\Scripts\Activate.ps1`. The private Streamlit Community Cloud deployment uses Python 3.12. Dependencies are constrained to known compatible major-version ranges; exact deployed versions have not yet been recorded.
 
 ## Validation
 
@@ -32,7 +32,21 @@ Activate the virtual environment before installing or running the above commands
 python -m unittest discover -s tests -v
 ```
 
-The tests exercise the overview metrics, filter behavior, table, and empty-result handling. The initial cloud deployment is a private validation step; runtime results will be recorded after testing.
+The included automated tests exercise the overview metrics, filter behavior, table, and empty-result handling; the automated suite has not yet been executed in the local isolated environment.
+
+### Private cloud validation (30 December 2026)
+
+[Open the dashboard (authorized viewers only)](https://sahar-business-analytics.streamlit.app/).
+
+Manual browser tests passed:
+
+- Initial load: 1,000 records, total simulated annual salary 91,494,900, maximum 182,400; both charts rendered.
+- Country filtering: excluding Brazil reduced headcount to 664 and recalculated the KPIs and charts.
+- Table view: the filtered employee rows and descriptive statistics displayed correctly, including count 664.
+- Empty selection: displayed an explanatory message rather than an exception.
+- Privacy: the app's public-sharing switch was confirmed off.
+
+The original dashboard's historical startup error was not independently reproduced. This repaired demonstration is working on Streamlit Community Cloud; public release remains subject to owner approval.
 
 ## Data dictionary
 
