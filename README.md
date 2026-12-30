@@ -4,7 +4,7 @@ An interactive employee and compensation analytics project built with Python, pa
 
 ## Explore the dashboard
 
-[Open the private Streamlit demo (authorized viewers only)](https://sahar-business-analytics.streamlit.app/).
+[Open the live Streamlit dashboard](https://sahar-business-analytics.streamlit.app/).
 
 - **Overview:** four filter-aware KPI cards (employee count, total annual payroll, mean annual salary, median annual salary), followed by four interactive charts.
 - **Workforce and payroll:** sorted horizontal bars compare total payroll by department and employee count by business unit.
@@ -63,7 +63,7 @@ Department and business-unit payroll totals reconcile with the grand total. Excl
 - Clearing all countries displayed the empty-selection message; Reset filters restored all 1,000 records and original statistics.
 - The public-sharing switch was confirmed off. The desktop layout was visually inspected, including both median reference lines and the table/summary layout.
 
-The original historical startup error was not independently reproduced. Public release remains subject to owner approval.
+The original historical startup error was not independently reproduced. The demonstration was approved for public release on 30 December 2026. It uses synthetic data only.
 
 ## Data dictionary
 
