@@ -1,23 +1,33 @@
-[data-testid=metric-container]
-{
-    box-shadow: 0 0 4px #c9c9c9;
-    padding: 10px;
-
+/* Standalone portfolio dashboard, not the personal website. */
+.block-container {
+    max-width: 1420px;
+    padding-top: 3.6rem;
+    padding-left: clamp(1rem, 3vw, 2.8rem);
+    padding-right: clamp(1rem, 3vw, 2.8rem);
 }
-
-.plot-container>div{
-    box-shadow:  0 0 4px #0a0a0a; 
-    padding: 10px;
-    
+[data-testid="stMetric"] {
+    box-sizing: border-box;
+    background: #182335;
+    border: 1px solid #304258;
+    border-radius: 12px;
+    padding: 12px 14px 14px;
+    min-height: 100px;
+    width: 100%;
 }
-
-
-
-.div[data-testid="stExpander"]div[role="button"]p
-{
-    font-size: 1.3rem;
-    color:#854484;
+[data-testid="stMetricLabel"] {
+    color: #B8C8DB;
 }
-
-
-
+[data-testid="stMetricValue"] {
+    color: #F2F6FC;
+    font-size: clamp(1.15rem, 2vw, 1.75rem);
+    font-weight: 650;
+    letter-spacing: -0.025em;
+}
+[data-testid="stPlotlyChart"] {
+    border: 1px solid #304258;
+    border-radius: 12px;
+    overflow: hidden;
+}
+[data-testid="stSidebar"] {
+    border-right: 1px solid #304258;
+}
