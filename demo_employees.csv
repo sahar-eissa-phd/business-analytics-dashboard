@@ -1,0 +1,1001 @@
+id,JobTitle,Department,BusinessUnit,AnnualSalary,Country
+1,Marketing Associate,Marketing,Operations,47300,United States
+2,Engineering Manager,Engineering,Specialty Products,135900,United States
+3,Sales Representative,Sales,Specialty Products,55000,Canada
+4,Marketing Manager,Marketing,Research & Development,107400,Canada
+5,Marketing Analyst,Marketing,Specialty Products,67400,Canada
+6,Financial Analyst,Finance,Corporate,63900,Brazil
+7,Senior Accountant,Accounting,Corporate,69400,United States
+8,Financial Analyst,Finance,Research & Development,86300,United States
+9,Accounting Manager,Accounting,Operations,119300,United States
+10,HR Associate,Human Resources,Specialty Products,54600,United States
+11,Financial Analyst,Finance,Operations,81000,United States
+12,HR Manager,Human Resources,Research & Development,108900,Canada
+13,Marketing Associate,Marketing,Corporate,52200,Canada
+14,Accounting Manager,Accounting,Research & Development,80000,United States
+15,Accounting Manager,Accounting,Specialty Products,102500,Canada
+16,Systems Analyst,IT,Research & Development,108500,United States
+17,Account Manager,Sales,Specialty Products,73000,United States
+18,Finance Manager,Finance,Operations,142000,Canada
+19,Software Engineer,Engineering,Corporate,75600,Brazil
+20,IT Manager,IT,Corporate,109800,Brazil
+21,IT Specialist,IT,Specialty Products,67500,Canada
+22,Senior Engineer,Engineering,Corporate,102600,Canada
+23,IT Specialist,IT,Corporate,62000,Brazil
+24,Account Manager,Sales,Operations,63000,Brazil
+25,Accountant,Accounting,Corporate,67400,Canada
+26,Systems Analyst,IT,Operations,95600,Canada
+27,Accounting Manager,Accounting,Research & Development,94100,United States
+28,Account Manager,Sales,Research & Development,91400,Canada
+29,Finance Manager,Finance,Operations,135200,United States
+30,HR Associate,Human Resources,Specialty Products,56300,United States
+31,Accountant,Accounting,Specialty Products,61500,Canada
+32,IT Specialist,IT,Research & Development,59600,Canada
+33,Finance Specialist,Finance,Operations,89300,Canada
+34,Financial Analyst,Finance,Specialty Products,72600,Brazil
+35,HR Manager,Human Resources,Specialty Products,99900,Brazil
+36,Account Manager,Sales,Corporate,95100,United States
+37,HR Associate,Human Resources,Corporate,53400,United States
+38,Senior Accountant,Accounting,Corporate,99100,Brazil
+39,Senior Accountant,Accounting,Specialty Products,89200,Canada
+40,Account Manager,Sales,Corporate,84500,Brazil
+41,Software Engineer,Engineering,Specialty Products,99000,United States
+42,HR Associate,Human Resources,Research & Development,56400,United States
+43,Account Manager,Sales,Research & Development,83800,United States
+44,IT Specialist,IT,Specialty Products,60900,Canada
+45,HR Specialist,Human Resources,Specialty Products,68800,Brazil
+46,Marketing Manager,Marketing,Research & Development,144600,Canada
+47,Marketing Manager,Marketing,Operations,96800,Brazil
+48,IT Manager,IT,Specialty Products,130100,Canada
+49,Marketing Analyst,Marketing,Corporate,73000,Canada
+50,Marketing Manager,Marketing,Specialty Products,101000,United States
+51,Engineering Manager,Engineering,Research & Development,127900,United States
+52,Financial Analyst,Finance,Corporate,81700,Canada
+53,Software Engineer,Engineering,Corporate,72500,Canada
+54,Sales Manager,Sales,Research & Development,94900,Canada
+55,Senior Engineer,Engineering,Corporate,122600,United States
+56,Marketing Manager,Marketing,Specialty Products,79900,Brazil
+57,Software Engineer,Engineering,Operations,78500,Brazil
+58,Marketing Associate,Marketing,Operations,44200,Canada
+59,Accountant,Accounting,Research & Development,66300,Canada
+60,Finance Manager,Finance,Specialty Products,117900,United States
+61,Account Manager,Sales,Specialty Products,67400,United States
+62,Account Manager,Sales,Research & Development,77500,Canada
+63,Senior Accountant,Accounting,Corporate,83900,United States
+64,Marketing Analyst,Marketing,Research & Development,66100,United States
+65,IT Specialist,IT,Corporate,52600,Brazil
+66,Engineering Manager,Engineering,Corporate,148100,Brazil
+67,Senior Accountant,Accounting,Research & Development,97500,Brazil
+68,Senior Engineer,Engineering,Operations,131700,Brazil
+69,HR Specialist,Human Resources,Operations,76600,United States
+70,Engineering Manager,Engineering,Operations,146500,Canada
+71,Marketing Analyst,Marketing,Research & Development,81500,Canada
+72,HR Manager,Human Resources,Operations,94500,Canada
+73,Sales Manager,Sales,Operations,123900,Brazil
+74,Marketing Associate,Marketing,Specialty Products,46200,United States
+75,Finance Specialist,Finance,Research & Development,109800,Brazil
+76,HR Associate,Human Resources,Corporate,48600,Canada
+77,Marketing Associate,Marketing,Corporate,53100,Brazil
+78,Marketing Analyst,Marketing,Specialty Products,58800,Brazil
+79,HR Associate,Human Resources,Operations,54300,Brazil
+80,IT Manager,IT,Research & Development,143200,Brazil
+81,Accounting Manager,Accounting,Corporate,125300,United States
+82,Financial Analyst,Finance,Operations,83700,Canada
+83,Accounting Manager,Accounting,Operations,139400,Canada
+84,IT Manager,IT,Specialty Products,105900,Brazil
+85,Financial Analyst,Finance,Research & Development,71500,Brazil
+86,HR Specialist,Human Resources,Operations,74900,Brazil
+87,HR Specialist,Human Resources,Specialty Products,77700,Brazil
+88,Marketing Manager,Marketing,Research & Development,114400,United States
+89,Senior Engineer,Engineering,Corporate,115900,United States
+90,Sales Manager,Sales,Research & Development,114900,United States
+91,Marketing Manager,Marketing,Research & Development,108400,Brazil
+92,IT Specialist,IT,Corporate,58400,Brazil
+93,Senior Accountant,Accounting,Specialty Products,101100,Brazil
+94,Finance Specialist,Finance,Corporate,89600,Brazil
+95,Accounting Manager,Accounting,Research & Development,95500,Brazil
+96,Marketing Analyst,Marketing,Corporate,81200,United States
+97,Accounting Manager,Accounting,Corporate,94300,Brazil
+98,Finance Specialist,Finance,Specialty Products,101500,United States
+99,Finance Manager,Finance,Specialty Products,128600,Canada
+100,Accounting Manager,Accounting,Research & Development,117300,Canada
+101,Marketing Manager,Marketing,Research & Development,104700,United States
+102,Software Engineer,Engineering,Operations,67200,Canada
+103,Software Engineer,Engineering,Research & Development,56200,Brazil
+104,Finance Specialist,Finance,Corporate,86700,Brazil
+105,Software Engineer,Engineering,Research & Development,85400,Canada
+106,HR Manager,Human Resources,Corporate,85400,Canada
+107,HR Associate,Human Resources,Operations,63800,Brazil
+108,HR Specialist,Human Resources,Research & Development,74300,Brazil
+109,HR Specialist,Human Resources,Research & Development,78600,Brazil
+110,Senior Engineer,Engineering,Specialty Products,139100,Canada
+111,Marketing Manager,Marketing,Research & Development,101800,Brazil
+112,Software Engineer,Engineering,Corporate,80500,Canada
+113,Sales Manager,Sales,Corporate,127300,Brazil
+114,Senior Accountant,Accounting,Research & Development,94500,Brazil
+115,Senior Engineer,Engineering,Corporate,120900,Brazil
+116,Senior Accountant,Accounting,Research & Development,98500,Canada
+117,Marketing Analyst,Marketing,Corporate,70700,Brazil
+118,Senior Engineer,Engineering,Corporate,120100,Brazil
+119,Financial Analyst,Finance,Corporate,60200,United States
+120,HR Manager,Human Resources,Research & Development,88700,Canada
+121,Systems Analyst,IT,Operations,86300,Canada
+122,Sales Representative,Sales,Corporate,57600,Brazil
+123,Marketing Analyst,Marketing,Research & Development,93900,United States
+124,HR Associate,Human Resources,Research & Development,60900,United States
+125,Financial Analyst,Finance,Corporate,86100,Brazil
+126,Systems Analyst,IT,Research & Development,77900,United States
+127,IT Specialist,IT,Research & Development,52600,United States
+128,Systems Analyst,IT,Specialty Products,110500,Canada
+129,Finance Manager,Finance,Specialty Products,119000,Canada
+130,Accountant,Accounting,Operations,62400,Canada
+131,Senior Engineer,Engineering,Specialty Products,115300,Canada
+132,Sales Manager,Sales,Specialty Products,80700,United States
+133,HR Manager,Human Resources,Specialty Products,101600,United States
+134,Finance Specialist,Finance,Operations,93700,Brazil
+135,IT Specialist,IT,Specialty Products,57000,Brazil
+136,Marketing Analyst,Marketing,Operations,71000,Brazil
+137,Account Manager,Sales,Corporate,90500,Canada
+138,Finance Manager,Finance,Research & Development,125500,Brazil
+139,Software Engineer,Engineering,Operations,100700,Brazil
+140,Marketing Manager,Marketing,Operations,107000,United States
+141,Accounting Manager,Accounting,Research & Development,107100,Canada
+142,HR Specialist,Human Resources,Specialty Products,71000,Canada
+143,Marketing Analyst,Marketing,Specialty Products,64000,United States
+144,Senior Engineer,Engineering,Operations,124000,Canada
+145,Finance Specialist,Finance,Research & Development,92800,Brazil
+146,Sales Manager,Sales,Specialty Products,114200,United States
+147,HR Associate,Human Resources,Specialty Products,60900,United States
+148,Accountant,Accounting,Research & Development,66900,Brazil
+149,Senior Engineer,Engineering,Operations,116400,United States
+150,Systems Analyst,IT,Specialty Products,81800,United States
+151,Sales Manager,Sales,Corporate,111600,Canada
+152,Sales Manager,Sales,Corporate,113700,Canada
+153,HR Specialist,Human Resources,Research & Development,68800,Canada
+154,Software Engineer,Engineering,Research & Development,85400,United States
+155,Financial Analyst,Finance,Corporate,78700,Brazil
+156,Finance Manager,Finance,Research & Development,127900,Brazil
+157,IT Manager,IT,Operations,154900,Canada
+158,Engineering Manager,Engineering,Research & Development,168800,Canada
+159,HR Specialist,Human Resources,Operations,97200,Brazil
+160,Accounting Manager,Accounting,Corporate,112000,United States
+161,Marketing Associate,Marketing,Research & Development,60800,Brazil
+162,Financial Analyst,Finance,Specialty Products,72400,United States
+163,Accountant,Accounting,Research & Development,63000,Canada
+164,HR Associate,Human Resources,Operations,68400,Brazil
+165,HR Manager,Human Resources,Operations,105000,Brazil
+166,Marketing Analyst,Marketing,Research & Development,74900,Brazil
+167,Sales Manager,Sales,Specialty Products,110000,Brazil
+168,Sales Manager,Sales,Specialty Products,99500,Canada
+169,Finance Manager,Finance,Research & Development,142400,United States
+170,Software Engineer,Engineering,Research & Development,92700,Canada
+171,Senior Engineer,Engineering,Specialty Products,107200,Brazil
+172,Senior Engineer,Engineering,Corporate,100900,Brazil
+173,Financial Analyst,Finance,Research & Development,72500,United States
+174,Finance Manager,Finance,Operations,111400,Canada
+175,Software Engineer,Engineering,Operations,97400,Brazil
+176,Account Manager,Sales,Research & Development,91700,Brazil
+177,Software Engineer,Engineering,Specialty Products,104500,Brazil
+178,Marketing Associate,Marketing,Corporate,46700,Brazil
+179,Financial Analyst,Finance,Operations,61800,United States
+180,Marketing Manager,Marketing,Research & Development,112200,Canada
+181,HR Associate,Human Resources,Specialty Products,52900,United States
+182,Marketing Associate,Marketing,Corporate,57100,Brazil
+183,HR Specialist,Human Resources,Specialty Products,75000,Brazil
+184,IT Manager,IT,Operations,125100,Brazil
+185,Accounting Manager,Accounting,Corporate,101000,United States
+186,Engineering Manager,Engineering,Research & Development,139100,United States
+187,HR Manager,Human Resources,Specialty Products,91600,Brazil
+188,Account Manager,Sales,Specialty Products,70900,Brazil
+189,Engineering Manager,Engineering,Corporate,139700,United States
+190,Finance Specialist,Finance,Corporate,105200,Brazil
+191,Engineering Manager,Engineering,Specialty Products,115000,Canada
+192,Accountant,Accounting,Research & Development,63100,Canada
+193,Accountant,Accounting,Corporate,67700,United States
+194,Sales Manager,Sales,Corporate,117500,Brazil
+195,IT Specialist,IT,Corporate,47900,Brazil
+196,Finance Manager,Finance,Research & Development,133800,Canada
+197,Sales Manager,Sales,Operations,107700,Brazil
+198,Finance Specialist,Finance,Specialty Products,107500,Canada
+199,Finance Specialist,Finance,Operations,103100,United States
+200,Software Engineer,Engineering,Specialty Products,74200,Brazil
+201,HR Associate,Human Resources,Research & Development,46600,Canada
+202,Engineering Manager,Engineering,Research & Development,114700,United States
+203,Sales Manager,Sales,Corporate,114800,Brazil
+204,Marketing Manager,Marketing,Research & Development,111700,Brazil
+205,Marketing Manager,Marketing,Corporate,104000,United States
+206,HR Specialist,Human Resources,Research & Development,74300,Canada
+207,Senior Accountant,Accounting,Corporate,78400,Canada
+208,Software Engineer,Engineering,Research & Development,87300,United States
+209,Finance Manager,Finance,Corporate,113000,Brazil
+210,Marketing Analyst,Marketing,Corporate,76400,Brazil
+211,HR Manager,Human Resources,Research & Development,89800,United States
+212,Marketing Associate,Marketing,Corporate,56700,United States
+213,Marketing Analyst,Marketing,Research & Development,65300,United States
+214,HR Associate,Human Resources,Specialty Products,60900,Canada
+215,HR Specialist,Human Resources,Corporate,80600,Canada
+216,Marketing Manager,Marketing,Research & Development,97900,United States
+217,Sales Manager,Sales,Specialty Products,104900,Brazil
+218,HR Manager,Human Resources,Research & Development,71400,United States
+219,HR Associate,Human Resources,Research & Development,52100,Canada
+220,Sales Representative,Sales,Operations,65700,Canada
+221,IT Specialist,IT,Corporate,63500,United States
+222,Engineering Manager,Engineering,Operations,156300,Brazil
+223,Engineering Manager,Engineering,Specialty Products,128900,Canada
+224,Sales Representative,Sales,Corporate,53900,Canada
+225,Senior Accountant,Accounting,Corporate,90600,United States
+226,Engineering Manager,Engineering,Operations,135500,United States
+227,Marketing Manager,Marketing,Specialty Products,111800,Brazil
+228,Marketing Associate,Marketing,Corporate,58400,United States
+229,Financial Analyst,Finance,Research & Development,82700,Canada
+230,Finance Manager,Finance,Operations,114700,United States
+231,Finance Manager,Finance,Specialty Products,132000,United States
+232,Engineering Manager,Engineering,Specialty Products,162100,Canada
+233,Sales Representative,Sales,Corporate,69400,United States
+234,Sales Manager,Sales,Research & Development,114000,Canada
+235,HR Associate,Human Resources,Corporate,51400,Canada
+236,HR Specialist,Human Resources,Operations,74300,United States
+237,Systems Analyst,IT,Specialty Products,86100,Brazil
+238,Sales Manager,Sales,Operations,110400,Canada
+239,Account Manager,Sales,Operations,75000,Canada
+240,Marketing Analyst,Marketing,Specialty Products,78800,Brazil
+241,Senior Accountant,Accounting,Research & Development,80900,Brazil
+242,Finance Manager,Finance,Specialty Products,135700,Canada
+243,IT Specialist,IT,Research & Development,64300,Canada
+244,IT Manager,IT,Research & Development,120100,Canada
+245,HR Specialist,Human Resources,Research & Development,81100,Canada
+246,IT Manager,IT,Operations,113300,Brazil
+247,Finance Manager,Finance,Operations,143200,Brazil
+248,Engineering Manager,Engineering,Corporate,127100,United States
+249,Marketing Associate,Marketing,Operations,57300,United States
+250,Marketing Associate,Marketing,Operations,51100,Brazil
+251,Marketing Associate,Marketing,Corporate,52700,Canada
+252,Finance Specialist,Finance,Specialty Products,89700,United States
+253,Sales Manager,Sales,Corporate,109300,Brazil
+254,IT Specialist,IT,Specialty Products,62300,Brazil
+255,IT Manager,IT,Specialty Products,118500,United States
+256,IT Manager,IT,Corporate,117500,United States
+257,Marketing Manager,Marketing,Research & Development,105800,Brazil
+258,Finance Specialist,Finance,Research & Development,96200,Brazil
+259,Finance Specialist,Finance,Research & Development,88200,United States
+260,Accountant,Accounting,Specialty Products,67700,United States
+261,Marketing Associate,Marketing,Research & Development,58500,Canada
+262,HR Manager,Human Resources,Operations,92400,Brazil
+263,Marketing Associate,Marketing,Corporate,55800,Canada
+264,IT Specialist,IT,Specialty Products,50400,Brazil
+265,Sales Representative,Sales,Specialty Products,60000,United States
+266,Marketing Manager,Marketing,Corporate,112200,Brazil
+267,Marketing Associate,Marketing,Corporate,43600,Brazil
+268,IT Manager,IT,Specialty Products,98700,Canada
+269,Senior Engineer,Engineering,Specialty Products,103400,United States
+270,Software Engineer,Engineering,Specialty Products,97600,Canada
+271,Marketing Manager,Marketing,Specialty Products,94100,Canada
+272,Sales Representative,Sales,Research & Development,62100,United States
+273,HR Specialist,Human Resources,Research & Development,73900,Brazil
+274,Engineering Manager,Engineering,Research & Development,128700,United States
+275,Accounting Manager,Accounting,Operations,98300,United States
+276,Finance Specialist,Finance,Research & Development,106900,Canada
+277,Financial Analyst,Finance,Corporate,78600,Canada
+278,Systems Analyst,IT,Research & Development,95500,Canada
+279,HR Associate,Human Resources,Operations,50600,Canada
+280,Finance Manager,Finance,Operations,128100,United States
+281,Marketing Manager,Marketing,Operations,131400,United States
+282,Finance Manager,Finance,Corporate,139300,United States
+283,Software Engineer,Engineering,Corporate,85700,Canada
+284,Finance Specialist,Finance,Operations,107900,Brazil
+285,IT Manager,IT,Specialty Products,123500,Canada
+286,IT Manager,IT,Operations,107000,Brazil
+287,HR Specialist,Human Resources,Specialty Products,82400,Canada
+288,Account Manager,Sales,Specialty Products,88000,United States
+289,Financial Analyst,Finance,Corporate,68500,Canada
+290,Systems Analyst,IT,Specialty Products,80200,Canada
+291,Finance Specialist,Finance,Operations,95100,Brazil
+292,Finance Manager,Finance,Operations,129700,Canada
+293,IT Manager,IT,Operations,117900,United States
+294,IT Specialist,IT,Operations,69200,Canada
+295,HR Manager,Human Resources,Research & Development,95500,Brazil
+296,Engineering Manager,Engineering,Corporate,154500,United States
+297,Sales Representative,Sales,Specialty Products,49100,United States
+298,IT Specialist,IT,Specialty Products,87800,Canada
+299,Systems Analyst,IT,Operations,97000,Brazil
+300,Financial Analyst,Finance,Operations,63100,United States
+301,HR Manager,Human Resources,Research & Development,93200,Brazil
+302,Accountant,Accounting,Corporate,56600,Brazil
+303,HR Manager,Human Resources,Operations,117700,Brazil
+304,Marketing Manager,Marketing,Corporate,123100,Brazil
+305,Senior Engineer,Engineering,Operations,127400,Canada
+306,Marketing Manager,Marketing,Operations,124400,United States
+307,IT Manager,IT,Specialty Products,103400,Brazil
+308,HR Manager,Human Resources,Specialty Products,109300,Brazil
+309,Accountant,Accounting,Operations,51500,United States
+310,Accountant,Accounting,Specialty Products,66000,Brazil
+311,Marketing Manager,Marketing,Specialty Products,112900,Brazil
+312,Senior Engineer,Engineering,Research & Development,115300,United States
+313,Account Manager,Sales,Specialty Products,88500,Canada
+314,Finance Manager,Finance,Specialty Products,127700,United States
+315,Finance Manager,Finance,Specialty Products,112700,United States
+316,Finance Manager,Finance,Corporate,115700,United States
+317,Accounting Manager,Accounting,Specialty Products,109900,Canada
+318,Marketing Associate,Marketing,Research & Development,56500,Brazil
+319,Accountant,Accounting,Corporate,57800,Brazil
+320,Engineering Manager,Engineering,Specialty Products,175800,Canada
+321,IT Manager,IT,Corporate,132200,United States
+322,Accountant,Accounting,Research & Development,80600,United States
+323,Finance Specialist,Finance,Research & Development,112600,United States
+324,Financial Analyst,Finance,Specialty Products,85100,Brazil
+325,Marketing Analyst,Marketing,Specialty Products,73500,United States
+326,HR Specialist,Human Resources,Operations,81300,United States
+327,Marketing Analyst,Marketing,Corporate,84500,Canada
+328,IT Specialist,IT,Specialty Products,65500,United States
+329,Accountant,Accounting,Operations,72500,United States
+330,Marketing Associate,Marketing,Research & Development,56800,United States
+331,HR Associate,Human Resources,Research & Development,56400,United States
+332,Account Manager,Sales,Operations,90400,United States
+333,HR Associate,Human Resources,Corporate,58500,Brazil
+334,IT Specialist,IT,Specialty Products,63600,Canada
+335,Sales Representative,Sales,Corporate,60100,Brazil
+336,IT Specialist,IT,Specialty Products,55400,United States
+337,Sales Representative,Sales,Research & Development,65500,Canada
+338,Engineering Manager,Engineering,Specialty Products,133700,Canada
+339,Marketing Analyst,Marketing,Research & Development,73800,Brazil
+340,Accountant,Accounting,Research & Development,72700,Brazil
+341,Financial Analyst,Finance,Research & Development,75800,United States
+342,Marketing Manager,Marketing,Specialty Products,105900,Canada
+343,Finance Specialist,Finance,Operations,116400,United States
+344,IT Manager,IT,Operations,108100,United States
+345,Marketing Associate,Marketing,Operations,64900,Canada
+346,Financial Analyst,Finance,Corporate,83900,Brazil
+347,Marketing Analyst,Marketing,Corporate,89400,Brazil
+348,Account Manager,Sales,Operations,76700,Canada
+349,Finance Manager,Finance,Specialty Products,121000,Brazil
+350,Finance Manager,Finance,Corporate,150000,Canada
+351,Marketing Analyst,Marketing,Operations,64600,United States
+352,Marketing Associate,Marketing,Research & Development,57300,Brazil
+353,Accounting Manager,Accounting,Operations,115600,United States
+354,Engineering Manager,Engineering,Operations,111000,Canada
+355,Sales Representative,Sales,Operations,57400,United States
+356,Finance Manager,Finance,Specialty Products,114700,Canada
+357,IT Specialist,IT,Specialty Products,67400,United States
+358,Sales Representative,Sales,Specialty Products,69100,United States
+359,IT Manager,IT,Specialty Products,119300,United States
+360,IT Specialist,IT,Specialty Products,66300,Brazil
+361,IT Manager,IT,Corporate,101900,Brazil
+362,HR Manager,Human Resources,Specialty Products,96300,Brazil
+363,IT Manager,IT,Specialty Products,126400,United States
+364,HR Manager,Human Resources,Research & Development,88500,Brazil
+365,Senior Accountant,Accounting,Specialty Products,106000,Brazil
+366,IT Specialist,IT,Specialty Products,68500,Canada
+367,Marketing Associate,Marketing,Operations,59700,United States
+368,Finance Manager,Finance,Research & Development,119800,Brazil
+369,Finance Manager,Finance,Operations,130400,Brazil
+370,Senior Engineer,Engineering,Specialty Products,118300,Brazil
+371,Finance Manager,Finance,Specialty Products,140600,Brazil
+372,HR Specialist,Human Resources,Operations,75200,Brazil
+373,Account Manager,Sales,Operations,83200,Canada
+374,Accounting Manager,Accounting,Specialty Products,101500,Canada
+375,Account Manager,Sales,Operations,79300,Brazil
+376,Senior Accountant,Accounting,Specialty Products,92900,United States
+377,Systems Analyst,IT,Corporate,91600,Brazil
+378,Systems Analyst,IT,Specialty Products,100100,United States
+379,Sales Manager,Sales,Specialty Products,115400,United States
+380,Senior Engineer,Engineering,Corporate,108100,Brazil
+381,HR Manager,Human Resources,Specialty Products,86600,Canada
+382,HR Associate,Human Resources,Specialty Products,54400,United States
+383,Finance Manager,Finance,Specialty Products,100300,Brazil
+384,Systems Analyst,IT,Corporate,69100,United States
+385,Senior Accountant,Accounting,Operations,96300,United States
+386,Senior Accountant,Accounting,Corporate,97400,Brazil
+387,Engineering Manager,Engineering,Research & Development,129100,Brazil
+388,Account Manager,Sales,Corporate,82200,Canada
+389,Accounting Manager,Accounting,Operations,153000,Canada
+390,IT Specialist,IT,Research & Development,68700,Canada
+391,Finance Manager,Finance,Research & Development,133600,United States
+392,Sales Manager,Sales,Research & Development,123100,United States
+393,Sales Representative,Sales,Operations,59900,Canada
+394,Account Manager,Sales,Research & Development,79500,Brazil
+395,Financial Analyst,Finance,Corporate,78700,Canada
+396,Engineering Manager,Engineering,Operations,127900,United States
+397,Senior Accountant,Accounting,Research & Development,93400,Canada
+398,Account Manager,Sales,Corporate,96800,Canada
+399,Sales Manager,Sales,Corporate,117700,Canada
+400,Finance Manager,Finance,Specialty Products,134900,Brazil
+401,HR Manager,Human Resources,Research & Development,105100,Canada
+402,Engineering Manager,Engineering,Specialty Products,107600,Brazil
+403,HR Manager,Human Resources,Corporate,99000,United States
+404,Marketing Associate,Marketing,Research & Development,49100,Brazil
+405,HR Specialist,Human Resources,Operations,68900,United States
+406,Finance Specialist,Finance,Corporate,94800,Canada
+407,Senior Accountant,Accounting,Operations,92800,United States
+408,Senior Accountant,Accounting,Specialty Products,85500,Brazil
+409,Marketing Associate,Marketing,Operations,55800,Brazil
+410,Senior Engineer,Engineering,Research & Development,101900,Canada
+411,Sales Representative,Sales,Operations,65000,Brazil
+412,Marketing Associate,Marketing,Corporate,51900,Brazil
+413,HR Manager,Human Resources,Corporate,100900,United States
+414,Marketing Manager,Marketing,Specialty Products,104900,United States
+415,IT Specialist,IT,Operations,52700,United States
+416,Marketing Manager,Marketing,Specialty Products,97100,Brazil
+417,Engineering Manager,Engineering,Research & Development,141900,Brazil
+418,Systems Analyst,IT,Specialty Products,96900,Canada
+419,Marketing Associate,Marketing,Research & Development,53800,Brazil
+420,Finance Manager,Finance,Research & Development,146300,Brazil
+421,Engineering Manager,Engineering,Corporate,144700,Canada
+422,Marketing Analyst,Marketing,Corporate,71900,Canada
+423,Sales Representative,Sales,Operations,66100,Canada
+424,Systems Analyst,IT,Research & Development,90500,United States
+425,HR Specialist,Human Resources,Specialty Products,84500,Brazil
+426,Sales Manager,Sales,Research & Development,139400,Brazil
+427,Accountant,Accounting,Specialty Products,52700,Canada
+428,HR Manager,Human Resources,Research & Development,99500,Brazil
+429,Accountant,Accounting,Corporate,75500,United States
+430,Sales Manager,Sales,Operations,121600,United States
+431,IT Manager,IT,Research & Development,122000,United States
+432,Sales Representative,Sales,Specialty Products,59400,Brazil
+433,HR Manager,Human Resources,Operations,86300,Brazil
+434,Senior Accountant,Accounting,Corporate,83500,United States
+435,HR Manager,Human Resources,Corporate,94300,Brazil
+436,Sales Representative,Sales,Specialty Products,63700,Brazil
+437,Senior Accountant,Accounting,Operations,78900,Canada
+438,Sales Manager,Sales,Specialty Products,110600,Brazil
+439,HR Associate,Human Resources,Corporate,54700,Canada
+440,Accountant,Accounting,Specialty Products,66400,Canada
+441,HR Manager,Human Resources,Corporate,97100,Brazil
+442,Marketing Manager,Marketing,Corporate,105400,Canada
+443,Senior Accountant,Accounting,Operations,90400,Canada
+444,Finance Manager,Finance,Operations,100900,Brazil
+445,HR Manager,Human Resources,Research & Development,95000,Brazil
+446,Marketing Analyst,Marketing,Operations,81700,Brazil
+447,Senior Accountant,Accounting,Specialty Products,101100,United States
+448,HR Specialist,Human Resources,Corporate,99000,Canada
+449,Senior Accountant,Accounting,Corporate,89400,Brazil
+450,Software Engineer,Engineering,Research & Development,68600,United States
+451,Finance Specialist,Finance,Operations,97800,Canada
+452,Engineering Manager,Engineering,Specialty Products,111600,United States
+453,Financial Analyst,Finance,Specialty Products,67100,Canada
+454,Senior Accountant,Accounting,Research & Development,99900,Canada
+455,Accounting Manager,Accounting,Operations,122200,Brazil
+456,Finance Specialist,Finance,Specialty Products,85300,United States
+457,HR Manager,Human Resources,Research & Development,80200,Brazil
+458,Engineering Manager,Engineering,Specialty Products,149600,Brazil
+459,Account Manager,Sales,Operations,82100,Canada
+460,Finance Manager,Finance,Corporate,131600,Brazil
+461,Senior Accountant,Accounting,Specialty Products,78000,Brazil
+462,Marketing Analyst,Marketing,Operations,83500,United States
+463,IT Specialist,IT,Corporate,56700,Canada
+464,Finance Specialist,Finance,Operations,74100,Canada
+465,Senior Engineer,Engineering,Specialty Products,124400,United States
+466,Marketing Manager,Marketing,Specialty Products,115000,Canada
+467,Sales Representative,Sales,Corporate,56800,Brazil
+468,Finance Specialist,Finance,Operations,114200,Canada
+469,HR Specialist,Human Resources,Research & Development,70600,United States
+470,Systems Analyst,IT,Corporate,91000,Brazil
+471,Senior Accountant,Accounting,Research & Development,110800,Brazil
+472,Sales Representative,Sales,Operations,66100,Brazil
+473,Financial Analyst,Finance,Corporate,88000,Brazil
+474,IT Specialist,IT,Research & Development,58800,Canada
+475,HR Specialist,Human Resources,Research & Development,87700,Brazil
+476,Senior Accountant,Accounting,Research & Development,85900,United States
+477,IT Manager,IT,Specialty Products,111200,Canada
+478,Engineering Manager,Engineering,Research & Development,162500,Brazil
+479,Finance Specialist,Finance,Operations,84700,Canada
+480,Finance Specialist,Finance,Specialty Products,105500,Canada
+481,Account Manager,Sales,Operations,92400,United States
+482,Engineering Manager,Engineering,Corporate,131200,Brazil
+483,HR Manager,Human Resources,Operations,100500,Brazil
+484,Senior Accountant,Accounting,Corporate,87800,Brazil
+485,Marketing Analyst,Marketing,Research & Development,69800,Brazil
+486,IT Manager,IT,Operations,89700,United States
+487,Financial Analyst,Finance,Corporate,84400,Canada
+488,Marketing Associate,Marketing,Research & Development,61500,United States
+489,HR Manager,Human Resources,Specialty Products,107300,Brazil
+490,Senior Engineer,Engineering,Operations,120800,Canada
+491,Accountant,Accounting,Research & Development,69000,Canada
+492,Accountant,Accounting,Corporate,68400,Canada
+493,Accounting Manager,Accounting,Operations,130100,United States
+494,Account Manager,Sales,Research & Development,70300,Canada
+495,Systems Analyst,IT,Research & Development,75200,Canada
+496,Systems Analyst,IT,Research & Development,91600,United States
+497,Account Manager,Sales,Research & Development,79400,United States
+498,Finance Specialist,Finance,Specialty Products,79900,Canada
+499,Account Manager,Sales,Specialty Products,97500,United States
+500,Marketing Analyst,Marketing,Corporate,76900,United States
+501,Engineering Manager,Engineering,Corporate,151200,Brazil
+502,Software Engineer,Engineering,Specialty Products,94400,Brazil
+503,Software Engineer,Engineering,Specialty Products,86700,United States
+504,HR Specialist,Human Resources,Corporate,65400,United States
+505,Finance Specialist,Finance,Operations,109100,United States
+506,Systems Analyst,IT,Research & Development,98400,United States
+507,Accounting Manager,Accounting,Research & Development,99100,Canada
+508,Marketing Analyst,Marketing,Research & Development,80800,Brazil
+509,Marketing Associate,Marketing,Operations,47900,Brazil
+510,Finance Specialist,Finance,Specialty Products,79200,Canada
+511,Systems Analyst,IT,Corporate,90200,United States
+512,Account Manager,Sales,Corporate,97100,Canada
+513,Marketing Manager,Marketing,Research & Development,101800,Canada
+514,Marketing Analyst,Marketing,Specialty Products,71500,Brazil
+515,Finance Manager,Finance,Specialty Products,142600,Canada
+516,Marketing Associate,Marketing,Operations,53600,United States
+517,Accountant,Accounting,Corporate,51900,Canada
+518,Software Engineer,Engineering,Research & Development,74600,Brazil
+519,HR Manager,Human Resources,Research & Development,107300,United States
+520,Marketing Associate,Marketing,Operations,62500,Canada
+521,Finance Specialist,Finance,Operations,97700,United States
+522,Financial Analyst,Finance,Corporate,83000,Canada
+523,Marketing Analyst,Marketing,Operations,68100,United States
+524,Systems Analyst,IT,Specialty Products,101900,Canada
+525,Sales Manager,Sales,Operations,105500,Brazil
+526,IT Specialist,IT,Corporate,69800,Canada
+527,Marketing Associate,Marketing,Research & Development,59200,United States
+528,HR Manager,Human Resources,Specialty Products,114600,United States
+529,IT Manager,IT,Operations,140600,Canada
+530,Senior Engineer,Engineering,Operations,103500,Brazil
+531,Sales Representative,Sales,Corporate,62000,United States
+532,Financial Analyst,Finance,Specialty Products,71000,United States
+533,Sales Manager,Sales,Operations,97700,Canada
+534,Software Engineer,Engineering,Specialty Products,53100,United States
+535,Marketing Associate,Marketing,Corporate,58000,Canada
+536,HR Associate,Human Resources,Operations,63900,United States
+537,Senior Engineer,Engineering,Research & Development,110900,Canada
+538,HR Associate,Human Resources,Operations,53800,Brazil
+539,Marketing Analyst,Marketing,Corporate,85200,Brazil
+540,Software Engineer,Engineering,Specialty Products,73300,Brazil
+541,Accounting Manager,Accounting,Corporate,123900,United States
+542,Accounting Manager,Accounting,Operations,100100,United States
+543,IT Manager,IT,Corporate,114100,Brazil
+544,Sales Representative,Sales,Corporate,54400,Canada
+545,IT Manager,IT,Operations,122500,Brazil
+546,Software Engineer,Engineering,Research & Development,87000,Canada
+547,HR Associate,Human Resources,Research & Development,55300,Canada
+548,IT Specialist,IT,Research & Development,58600,United States
+549,IT Manager,IT,Specialty Products,147500,United States
+550,Marketing Manager,Marketing,Corporate,115000,Canada
+551,Marketing Manager,Marketing,Operations,123200,Brazil
+552,Financial Analyst,Finance,Research & Development,75300,United States
+553,Marketing Analyst,Marketing,Operations,71300,Brazil
+554,Senior Engineer,Engineering,Research & Development,121200,United States
+555,HR Manager,Human Resources,Operations,101200,United States
+556,Senior Engineer,Engineering,Operations,142900,Brazil
+557,Sales Representative,Sales,Research & Development,58700,Canada
+558,Senior Accountant,Accounting,Operations,68700,Brazil
+559,Sales Manager,Sales,Research & Development,107800,Canada
+560,Finance Manager,Finance,Corporate,139500,United States
+561,Accountant,Accounting,Specialty Products,74400,United States
+562,Marketing Analyst,Marketing,Specialty Products,74100,Canada
+563,Finance Manager,Finance,Research & Development,126700,Canada
+564,Finance Manager,Finance,Operations,103200,Canada
+565,HR Specialist,Human Resources,Specialty Products,69100,United States
+566,Marketing Manager,Marketing,Research & Development,90600,United States
+567,Senior Accountant,Accounting,Specialty Products,97600,United States
+568,Systems Analyst,IT,Research & Development,84300,Canada
+569,Sales Representative,Sales,Specialty Products,66200,Brazil
+570,IT Specialist,IT,Specialty Products,75300,United States
+571,Finance Specialist,Finance,Specialty Products,96900,United States
+572,IT Specialist,IT,Corporate,62300,Brazil
+573,HR Associate,Human Resources,Research & Development,58100,Brazil
+574,Marketing Associate,Marketing,Specialty Products,57100,United States
+575,Senior Engineer,Engineering,Corporate,99700,Brazil
+576,HR Associate,Human Resources,Corporate,41100,Brazil
+577,Financial Analyst,Finance,Operations,61100,Canada
+578,HR Specialist,Human Resources,Operations,79500,Canada
+579,Sales Representative,Sales,Corporate,56400,Canada
+580,Software Engineer,Engineering,Research & Development,95500,United States
+581,Sales Representative,Sales,Research & Development,50300,Brazil
+582,Software Engineer,Engineering,Specialty Products,76500,Canada
+583,HR Manager,Human Resources,Operations,112800,United States
+584,IT Manager,IT,Corporate,108900,United States
+585,Software Engineer,Engineering,Specialty Products,92500,United States
+586,Senior Accountant,Accounting,Specialty Products,69900,Canada
+587,Marketing Associate,Marketing,Research & Development,51200,United States
+588,IT Specialist,IT,Research & Development,55300,United States
+589,Sales Manager,Sales,Operations,147000,United States
+590,Sales Manager,Sales,Corporate,99400,Brazil
+591,Systems Analyst,IT,Research & Development,92900,Canada
+592,Financial Analyst,Finance,Corporate,94300,Brazil
+593,Senior Engineer,Engineering,Operations,123000,United States
+594,Finance Manager,Finance,Operations,142300,United States
+595,Senior Accountant,Accounting,Research & Development,66400,Brazil
+596,Sales Representative,Sales,Operations,69000,United States
+597,Sales Manager,Sales,Research & Development,118800,Canada
+598,Sales Representative,Sales,Specialty Products,55900,United States
+599,Finance Specialist,Finance,Corporate,84100,Canada
+600,Accountant,Accounting,Corporate,74600,Canada
+601,HR Specialist,Human Resources,Corporate,78100,Canada
+602,HR Associate,Human Resources,Specialty Products,48300,Canada
+603,Marketing Associate,Marketing,Operations,62400,Canada
+604,Finance Specialist,Finance,Specialty Products,87800,United States
+605,HR Associate,Human Resources,Operations,61800,Brazil
+606,IT Manager,IT,Specialty Products,140500,United States
+607,Marketing Manager,Marketing,Corporate,127500,United States
+608,IT Specialist,IT,Research & Development,51200,Canada
+609,Sales Manager,Sales,Corporate,110500,Canada
+610,Accounting Manager,Accounting,Research & Development,97600,Canada
+611,Senior Accountant,Accounting,Operations,96300,United States
+612,IT Specialist,IT,Research & Development,63900,Brazil
+613,Finance Specialist,Finance,Research & Development,100200,Brazil
+614,Sales Manager,Sales,Specialty Products,115800,Brazil
+615,Financial Analyst,Finance,Operations,73900,Brazil
+616,Accounting Manager,Accounting,Operations,124300,Brazil
+617,Account Manager,Sales,Specialty Products,71600,Canada
+618,Sales Representative,Sales,Corporate,49300,Canada
+619,Marketing Associate,Marketing,Specialty Products,56000,Brazil
+620,Senior Engineer,Engineering,Corporate,124600,Brazil
+621,HR Manager,Human Resources,Operations,95200,United States
+622,Marketing Analyst,Marketing,Research & Development,66700,United States
+623,Sales Manager,Sales,Corporate,104800,Brazil
+624,Account Manager,Sales,Operations,86700,Brazil
+625,Systems Analyst,IT,Specialty Products,118200,United States
+626,IT Specialist,IT,Operations,61300,Brazil
+627,Senior Engineer,Engineering,Corporate,127400,Brazil
+628,Senior Accountant,Accounting,Operations,74000,Brazil
+629,Marketing Associate,Marketing,Corporate,56400,Brazil
+630,Finance Manager,Finance,Specialty Products,141100,Canada
+631,IT Specialist,IT,Research & Development,67900,Canada
+632,IT Specialist,IT,Specialty Products,70300,Brazil
+633,Accounting Manager,Accounting,Operations,112300,Brazil
+634,Systems Analyst,IT,Specialty Products,95300,United States
+635,IT Specialist,IT,Operations,62900,United States
+636,Financial Analyst,Finance,Operations,76000,Brazil
+637,Marketing Manager,Marketing,Research & Development,122800,Canada
+638,HR Specialist,Human Resources,Operations,86200,United States
+639,Accounting Manager,Accounting,Research & Development,105000,Canada
+640,Accountant,Accounting,Research & Development,71900,Canada
+641,Senior Engineer,Engineering,Research & Development,105800,Canada
+642,Sales Representative,Sales,Research & Development,70300,Canada
+643,Financial Analyst,Finance,Specialty Products,66700,Canada
+644,Sales Representative,Sales,Corporate,56800,Brazil
+645,Accountant,Accounting,Research & Development,57500,Brazil
+646,Senior Engineer,Engineering,Corporate,138900,Brazil
+647,Marketing Analyst,Marketing,Corporate,82700,Canada
+648,IT Manager,IT,Corporate,127900,United States
+649,Finance Specialist,Finance,Research & Development,105500,Canada
+650,Senior Engineer,Engineering,Operations,131500,Brazil
+651,Accounting Manager,Accounting,Operations,112700,United States
+652,Accountant,Accounting,Operations,75000,United States
+653,HR Associate,Human Resources,Operations,51900,Brazil
+654,IT Manager,IT,Corporate,145400,Canada
+655,Marketing Manager,Marketing,Corporate,126400,Canada
+656,Accountant,Accounting,Corporate,69200,United States
+657,Senior Accountant,Accounting,Research & Development,89800,United States
+658,IT Manager,IT,Specialty Products,134800,Brazil
+659,Accountant,Accounting,Specialty Products,68200,Brazil
+660,HR Associate,Human Resources,Specialty Products,57900,Canada
+661,Accounting Manager,Accounting,Corporate,122800,United States
+662,Finance Specialist,Finance,Research & Development,90100,United States
+663,Marketing Manager,Marketing,Corporate,112800,United States
+664,Engineering Manager,Engineering,Operations,155700,United States
+665,HR Specialist,Human Resources,Specialty Products,86900,United States
+666,IT Specialist,IT,Research & Development,59700,Canada
+667,Account Manager,Sales,Operations,95900,Brazil
+668,Sales Representative,Sales,Research & Development,55400,Brazil
+669,Engineering Manager,Engineering,Corporate,147100,Brazil
+670,Engineering Manager,Engineering,Operations,161200,Brazil
+671,Finance Specialist,Finance,Specialty Products,89000,United States
+672,IT Specialist,IT,Corporate,73600,Canada
+673,Systems Analyst,IT,Operations,87700,United States
+674,HR Specialist,Human Resources,Specialty Products,62500,Canada
+675,Finance Specialist,Finance,Operations,84600,Brazil
+676,Sales Manager,Sales,Operations,102000,United States
+677,Senior Accountant,Accounting,Research & Development,88900,Canada
+678,Account Manager,Sales,Research & Development,88700,Canada
+679,Sales Manager,Sales,Specialty Products,113900,Brazil
+680,Finance Specialist,Finance,Specialty Products,90400,United States
+681,Marketing Analyst,Marketing,Corporate,72600,United States
+682,Finance Specialist,Finance,Operations,109600,Canada
+683,Senior Engineer,Engineering,Specialty Products,113300,United States
+684,Account Manager,Sales,Research & Development,92700,United States
+685,Account Manager,Sales,Research & Development,81400,United States
+686,Systems Analyst,IT,Research & Development,89400,Canada
+687,IT Manager,IT,Specialty Products,114300,Canada
+688,Senior Accountant,Accounting,Specialty Products,95500,Canada
+689,HR Associate,Human Resources,Operations,43300,Brazil
+690,Sales Representative,Sales,Corporate,57200,Brazil
+691,Accountant,Accounting,Operations,76700,Canada
+692,Finance Manager,Finance,Research & Development,113100,Canada
+693,HR Associate,Human Resources,Operations,56600,United States
+694,HR Specialist,Human Resources,Research & Development,72600,United States
+695,Senior Engineer,Engineering,Specialty Products,88100,Canada
+696,Engineering Manager,Engineering,Operations,148300,United States
+697,Account Manager,Sales,Corporate,94400,United States
+698,Sales Manager,Sales,Specialty Products,112500,Brazil
+699,Accountant,Accounting,Operations,66800,Brazil
+700,Marketing Associate,Marketing,Research & Development,51100,Brazil
+701,IT Manager,IT,Corporate,123100,United States
+702,Senior Accountant,Accounting,Specialty Products,98600,Canada
+703,Finance Specialist,Finance,Corporate,92400,United States
+704,HR Associate,Human Resources,Operations,55100,United States
+705,Finance Specialist,Finance,Corporate,92200,United States
+706,Marketing Associate,Marketing,Specialty Products,44300,United States
+707,Sales Manager,Sales,Research & Development,138300,Canada
+708,Marketing Analyst,Marketing,Research & Development,65200,Brazil
+709,Senior Engineer,Engineering,Operations,92900,Brazil
+710,Sales Manager,Sales,Specialty Products,114600,Canada
+711,Finance Specialist,Finance,Corporate,88400,Canada
+712,HR Specialist,Human Resources,Research & Development,72500,Brazil
+713,IT Manager,IT,Corporate,111700,Canada
+714,Marketing Manager,Marketing,Research & Development,115000,United States
+715,Marketing Analyst,Marketing,Operations,75300,Canada
+716,Sales Manager,Sales,Research & Development,105700,United States
+717,Accountant,Accounting,Research & Development,59600,United States
+718,Marketing Manager,Marketing,Corporate,91300,Canada
+719,Accounting Manager,Accounting,Research & Development,89800,United States
+720,Marketing Manager,Marketing,Operations,126600,Brazil
+721,Senior Accountant,Accounting,Corporate,74900,Canada
+722,Systems Analyst,IT,Research & Development,91400,United States
+723,HR Manager,Human Resources,Specialty Products,109400,Canada
+724,Accountant,Accounting,Specialty Products,61700,Brazil
+725,HR Manager,Human Resources,Research & Development,90600,United States
+726,Finance Specialist,Finance,Research & Development,102600,Brazil
+727,HR Manager,Human Resources,Corporate,131400,United States
+728,Financial Analyst,Finance,Research & Development,72800,United States
+729,Sales Representative,Sales,Corporate,58700,Canada
+730,Marketing Analyst,Marketing,Corporate,78100,Brazil
+731,Finance Manager,Finance,Research & Development,124200,Brazil
+732,Software Engineer,Engineering,Corporate,70100,Brazil
+733,Engineering Manager,Engineering,Research & Development,142100,Canada
+734,Accounting Manager,Accounting,Corporate,105900,United States
+735,HR Manager,Human Resources,Research & Development,101600,United States
+736,Senior Accountant,Accounting,Specialty Products,102600,United States
+737,Finance Specialist,Finance,Corporate,100800,United States
+738,Marketing Analyst,Marketing,Operations,68100,Canada
+739,HR Associate,Human Resources,Specialty Products,42700,United States
+740,Account Manager,Sales,Research & Development,89800,Canada
+741,Marketing Associate,Marketing,Research & Development,63900,United States
+742,Sales Manager,Sales,Research & Development,117300,Canada
+743,Accountant,Accounting,Specialty Products,73000,Brazil
+744,Systems Analyst,IT,Operations,91000,United States
+745,Finance Manager,Finance,Corporate,150000,Canada
+746,Marketing Associate,Marketing,Operations,62400,Brazil
+747,HR Specialist,Human Resources,Specialty Products,79800,Canada
+748,Systems Analyst,IT,Operations,83500,United States
+749,Engineering Manager,Engineering,Corporate,146000,Canada
+750,Systems Analyst,IT,Corporate,97900,United States
+751,Senior Accountant,Accounting,Specialty Products,97000,United States
+752,Accountant,Accounting,Operations,58900,United States
+753,Accounting Manager,Accounting,Corporate,126100,Brazil
+754,Account Manager,Sales,Specialty Products,92200,United States
+755,Systems Analyst,IT,Corporate,88500,United States
+756,Engineering Manager,Engineering,Operations,130900,Brazil
+757,IT Specialist,IT,Specialty Products,71000,Brazil
+758,Senior Engineer,Engineering,Operations,140600,Brazil
+759,Marketing Analyst,Marketing,Specialty Products,73300,Canada
+760,Account Manager,Sales,Research & Development,91400,Canada
+761,Marketing Manager,Marketing,Research & Development,120700,Canada
+762,Systems Analyst,IT,Research & Development,91200,Brazil
+763,Senior Accountant,Accounting,Corporate,74400,Brazil
+764,Senior Engineer,Engineering,Research & Development,130700,United States
+765,IT Specialist,IT,Research & Development,63900,United States
+766,Sales Representative,Sales,Specialty Products,63900,United States
+767,Engineering Manager,Engineering,Research & Development,168200,Canada
+768,Systems Analyst,IT,Research & Development,90600,Canada
+769,Sales Representative,Sales,Specialty Products,49000,Canada
+770,Marketing Associate,Marketing,Corporate,52600,United States
+771,IT Specialist,IT,Corporate,72900,United States
+772,Account Manager,Sales,Research & Development,92500,Canada
+773,Systems Analyst,IT,Specialty Products,101200,United States
+774,Accountant,Accounting,Operations,47600,Brazil
+775,HR Manager,Human Resources,Research & Development,106700,Brazil
+776,Marketing Manager,Marketing,Corporate,112300,Brazil
+777,Marketing Associate,Marketing,Operations,56600,Brazil
+778,Accountant,Accounting,Specialty Products,57400,Canada
+779,Account Manager,Sales,Corporate,85200,Brazil
+780,Sales Representative,Sales,Research & Development,67800,Canada
+781,Accountant,Accounting,Research & Development,62600,Canada
+782,IT Specialist,IT,Research & Development,53100,Canada
+783,HR Manager,Human Resources,Research & Development,113600,United States
+784,Accounting Manager,Accounting,Specialty Products,115200,Brazil
+785,HR Specialist,Human Resources,Specialty Products,70100,United States
+786,Marketing Analyst,Marketing,Operations,59900,United States
+787,Marketing Analyst,Marketing,Corporate,93400,United States
+788,HR Specialist,Human Resources,Corporate,57200,Canada
+789,HR Manager,Human Resources,Research & Development,93600,Canada
+790,IT Specialist,IT,Research & Development,68600,United States
+791,IT Manager,IT,Research & Development,110000,Brazil
+792,Sales Manager,Sales,Specialty Products,123000,Canada
+793,HR Associate,Human Resources,Research & Development,55400,Brazil
+794,IT Specialist,IT,Research & Development,69100,Brazil
+795,HR Manager,Human Resources,Research & Development,100600,Brazil
+796,Account Manager,Sales,Corporate,84000,Canada
+797,Systems Analyst,IT,Research & Development,91700,Brazil
+798,Marketing Manager,Marketing,Specialty Products,100000,Brazil
+799,Software Engineer,Engineering,Corporate,84900,Canada
+800,Marketing Analyst,Marketing,Research & Development,85400,United States
+801,Marketing Manager,Marketing,Corporate,125500,Canada
+802,Systems Analyst,IT,Specialty Products,77100,United States
+803,Financial Analyst,Finance,Operations,73500,Brazil
+804,Engineering Manager,Engineering,Specialty Products,150300,Brazil
+805,HR Specialist,Human Resources,Research & Development,76800,Brazil
+806,Software Engineer,Engineering,Specialty Products,88100,United States
+807,Systems Analyst,IT,Research & Development,84900,United States
+808,Sales Representative,Sales,Corporate,64300,Brazil
+809,HR Associate,Human Resources,Corporate,53500,Canada
+810,IT Specialist,IT,Corporate,60200,Canada
+811,Finance Manager,Finance,Research & Development,141100,United States
+812,Software Engineer,Engineering,Operations,87200,United States
+813,Account Manager,Sales,Specialty Products,102400,Canada
+814,IT Manager,IT,Corporate,131800,Brazil
+815,Senior Accountant,Accounting,Research & Development,99900,Brazil
+816,Marketing Manager,Marketing,Operations,108600,United States
+817,Finance Manager,Finance,Corporate,132300,Canada
+818,Account Manager,Sales,Specialty Products,83300,Brazil
+819,HR Specialist,Human Resources,Specialty Products,85900,Canada
+820,Finance Manager,Finance,Operations,129300,Brazil
+821,HR Specialist,Human Resources,Operations,81800,United States
+822,IT Manager,IT,Corporate,148100,Brazil
+823,Finance Manager,Finance,Operations,145800,Canada
+824,HR Specialist,Human Resources,Corporate,67100,Brazil
+825,HR Manager,Human Resources,Specialty Products,117300,Canada
+826,Software Engineer,Engineering,Research & Development,89200,Brazil
+827,Marketing Manager,Marketing,Research & Development,92700,United States
+828,Sales Representative,Sales,Corporate,51600,United States
+829,Software Engineer,Engineering,Specialty Products,86700,United States
+830,Sales Representative,Sales,Operations,60300,Canada
+831,Marketing Manager,Marketing,Corporate,105000,Brazil
+832,Account Manager,Sales,Operations,97200,United States
+833,Account Manager,Sales,Operations,98900,United States
+834,Marketing Analyst,Marketing,Corporate,85000,United States
+835,Account Manager,Sales,Operations,85800,United States
+836,IT Manager,IT,Operations,105500,Canada
+837,Systems Analyst,IT,Operations,102700,Canada
+838,Financial Analyst,Finance,Research & Development,68000,Brazil
+839,Software Engineer,Engineering,Corporate,63200,Brazil
+840,Marketing Manager,Marketing,Operations,82100,Canada
+841,Marketing Associate,Marketing,Research & Development,58700,Canada
+842,Senior Accountant,Accounting,Specialty Products,103500,Canada
+843,HR Manager,Human Resources,Specialty Products,86600,Canada
+844,Sales Manager,Sales,Specialty Products,119600,Canada
+845,Senior Accountant,Accounting,Research & Development,97400,Canada
+846,Senior Engineer,Engineering,Operations,112800,Brazil
+847,Marketing Manager,Marketing,Specialty Products,122900,Brazil
+848,Accountant,Accounting,Corporate,58200,Brazil
+849,HR Associate,Human Resources,Corporate,59800,United States
+850,Marketing Manager,Marketing,Corporate,95100,Canada
+851,Financial Analyst,Finance,Specialty Products,88200,Brazil
+852,IT Manager,IT,Corporate,131500,United States
+853,Account Manager,Sales,Operations,81300,Canada
+854,Account Manager,Sales,Operations,94000,Canada
+855,Senior Accountant,Accounting,Specialty Products,90200,Brazil
+856,Financial Analyst,Finance,Operations,78900,United States
+857,HR Associate,Human Resources,Research & Development,47000,United States
+858,Account Manager,Sales,Operations,84900,United States
+859,Financial Analyst,Finance,Research & Development,70400,Canada
+860,IT Manager,IT,Research & Development,138700,Canada
+861,HR Manager,Human Resources,Corporate,96500,Canada
+862,Engineering Manager,Engineering,Operations,129800,Canada
+863,Accounting Manager,Accounting,Operations,101800,Canada
+864,Marketing Analyst,Marketing,Operations,83200,United States
+865,Finance Specialist,Finance,Operations,98900,Canada
+866,Account Manager,Sales,Operations,63800,Brazil
+867,Finance Manager,Finance,Research & Development,130700,Brazil
+868,Software Engineer,Engineering,Specialty Products,69300,Canada
+869,Engineering Manager,Engineering,Specialty Products,118000,United States
+870,Accounting Manager,Accounting,Research & Development,114400,Brazil
+871,Finance Specialist,Finance,Operations,92600,United States
+872,Accounting Manager,Accounting,Corporate,112600,United States
+873,HR Associate,Human Resources,Specialty Products,47900,Canada
+874,Finance Manager,Finance,Corporate,126600,United States
+875,Sales Representative,Sales,Operations,68700,United States
+876,Account Manager,Sales,Corporate,98500,United States
+877,Account Manager,Sales,Operations,77000,Canada
+878,Accounting Manager,Accounting,Corporate,126200,United States
+879,Systems Analyst,IT,Corporate,81600,Canada
+880,IT Manager,IT,Corporate,122600,United States
+881,Engineering Manager,Engineering,Operations,153300,Brazil
+882,Marketing Analyst,Marketing,Research & Development,83700,Canada
+883,Marketing Associate,Marketing,Specialty Products,53100,Canada
+884,HR Manager,Human Resources,Operations,123400,Canada
+885,Senior Engineer,Engineering,Specialty Products,123100,Brazil
+886,Marketing Analyst,Marketing,Operations,67000,United States
+887,Software Engineer,Engineering,Research & Development,87500,United States
+888,Senior Accountant,Accounting,Specialty Products,83000,Canada
+889,Senior Engineer,Engineering,Corporate,113500,Brazil
+890,Finance Manager,Finance,Specialty Products,153800,Brazil
+891,Engineering Manager,Engineering,Research & Development,135100,Brazil
+892,HR Manager,Human Resources,Corporate,94700,Brazil
+893,Software Engineer,Engineering,Research & Development,78800,Canada
+894,Systems Analyst,IT,Research & Development,87500,Canada
+895,Financial Analyst,Finance,Operations,69200,United States
+896,IT Manager,IT,Specialty Products,109000,Brazil
+897,Account Manager,Sales,Corporate,80500,Brazil
+898,Accountant,Accounting,Corporate,63700,Brazil
+899,IT Specialist,IT,Specialty Products,59100,United States
+900,HR Specialist,Human Resources,Research & Development,74600,Brazil
+901,HR Associate,Human Resources,Research & Development,50500,Canada
+902,Marketing Analyst,Marketing,Specialty Products,91400,Canada
+903,Financial Analyst,Finance,Research & Development,62900,Brazil
+904,Software Engineer,Engineering,Operations,92700,United States
+905,Finance Specialist,Finance,Corporate,95700,Brazil
+906,Senior Accountant,Accounting,Specialty Products,101500,Canada
+907,IT Specialist,IT,Specialty Products,57900,United States
+908,HR Specialist,Human Resources,Research & Development,62200,United States
+909,IT Manager,IT,Specialty Products,115100,Canada
+910,Sales Representative,Sales,Operations,65900,United States
+911,Marketing Associate,Marketing,Specialty Products,58500,United States
+912,IT Manager,IT,Research & Development,106300,Brazil
+913,Engineering Manager,Engineering,Research & Development,182400,Brazil
+914,Marketing Analyst,Marketing,Research & Development,100400,Canada
+915,Systems Analyst,IT,Operations,93700,United States
+916,Software Engineer,Engineering,Research & Development,98600,Brazil
+917,HR Specialist,Human Resources,Specialty Products,70500,United States
+918,Sales Manager,Sales,Corporate,112400,Canada
+919,Senior Engineer,Engineering,Operations,109200,United States
+920,Finance Specialist,Finance,Research & Development,89400,Canada
+921,Senior Engineer,Engineering,Operations,104800,United States
+922,Senior Accountant,Accounting,Research & Development,99800,United States
+923,Accounting Manager,Accounting,Operations,122600,Canada
+924,Sales Manager,Sales,Operations,92300,Brazil
+925,Software Engineer,Engineering,Operations,97400,Canada
+926,Systems Analyst,IT,Specialty Products,80200,Brazil
+927,HR Associate,Human Resources,Research & Development,59700,Brazil
+928,Finance Specialist,Finance,Research & Development,104300,Brazil
+929,Senior Engineer,Engineering,Operations,137500,Canada
+930,Software Engineer,Engineering,Operations,87700,Brazil
+931,Engineering Manager,Engineering,Corporate,141000,Canada
+932,Sales Representative,Sales,Research & Development,56500,Canada
+933,Accounting Manager,Accounting,Operations,120900,United States
+934,IT Manager,IT,Specialty Products,129900,Brazil
+935,Sales Manager,Sales,Specialty Products,126400,Brazil
+936,IT Manager,IT,Specialty Products,124600,United States
+937,Marketing Associate,Marketing,Specialty Products,49000,Canada
+938,HR Specialist,Human Resources,Research & Development,74000,Canada
+939,HR Manager,Human Resources,Research & Development,80000,United States
+940,Accounting Manager,Accounting,Operations,106500,Canada
+941,Accountant,Accounting,Operations,81000,Canada
+942,HR Manager,Human Resources,Operations,113500,Canada
+943,HR Associate,Human Resources,Operations,49900,United States
+944,IT Manager,IT,Research & Development,101600,United States
+945,Accountant,Accounting,Research & Development,66200,United States
+946,Engineering Manager,Engineering,Corporate,141000,Brazil
+947,Marketing Manager,Marketing,Research & Development,115600,Brazil
+948,HR Specialist,Human Resources,Specialty Products,68300,United States
+949,HR Manager,Human Resources,Research & Development,113600,Brazil
+950,Engineering Manager,Engineering,Specialty Products,127600,Brazil
+951,HR Specialist,Human Resources,Specialty Products,56800,United States
+952,Financial Analyst,Finance,Operations,75900,United States
+953,Marketing Associate,Marketing,Research & Development,56000,United States
+954,Account Manager,Sales,Corporate,70000,Canada
+955,Sales Manager,Sales,Corporate,120100,Canada
+956,Finance Specialist,Finance,Operations,78800,Brazil
+957,Financial Analyst,Finance,Research & Development,76400,United States
+958,Marketing Analyst,Marketing,Corporate,62500,Canada
+959,Accounting Manager,Accounting,Specialty Products,121700,Brazil
+960,HR Specialist,Human Resources,Corporate,81500,Brazil
+961,Senior Engineer,Engineering,Operations,114300,Canada
+962,Systems Analyst,IT,Specialty Products,87600,Canada
+963,HR Associate,Human Resources,Corporate,63300,United States
+964,Systems Analyst,IT,Research & Development,82900,Brazil
+965,IT Manager,IT,Operations,121000,United States
+966,Financial Analyst,Finance,Research & Development,82800,Brazil
+967,Marketing Manager,Marketing,Research & Development,103300,Brazil
+968,Marketing Manager,Marketing,Specialty Products,107100,United States
+969,Marketing Analyst,Marketing,Corporate,72100,Brazil
+970,Sales Representative,Sales,Corporate,60600,Brazil
+971,Account Manager,Sales,Specialty Products,96800,Canada
+972,Account Manager,Sales,Research & Development,81800,Canada
+973,Senior Accountant,Accounting,Operations,95100,Canada
+974,Senior Engineer,Engineering,Corporate,127000,Brazil
+975,Sales Manager,Sales,Research & Development,112500,Brazil
+976,Financial Analyst,Finance,Operations,77800,Canada
+977,Account Manager,Sales,Operations,73500,Brazil
+978,IT Manager,IT,Operations,119500,Brazil
+979,Senior Accountant,Accounting,Corporate,109000,Canada
+980,Financial Analyst,Finance,Specialty Products,63900,Brazil
+981,Systems Analyst,IT,Operations,70100,Canada
+982,IT Manager,IT,Specialty Products,91100,Canada
+983,Sales Manager,Sales,Specialty Products,127300,Brazil
+984,Marketing Associate,Marketing,Corporate,71200,Canada
+985,IT Specialist,IT,Corporate,76700,United States
+986,Financial Analyst,Finance,Specialty Products,87200,Canada
+987,Accounting Manager,Accounting,Operations,87400,Canada
+988,Marketing Manager,Marketing,Corporate,97000,United States
+989,Account Manager,Sales,Specialty Products,97200,Brazil
+990,Financial Analyst,Finance,Specialty Products,57000,United States
+991,Engineering Manager,Engineering,Research & Development,151200,Canada
+992,Financial Analyst,Finance,Operations,54700,United States
+993,IT Specialist,IT,Specialty Products,42800,Canada
+994,Sales Representative,Sales,Specialty Products,59500,United States
+995,Finance Manager,Finance,Operations,126500,Brazil
+996,Account Manager,Sales,Specialty Products,84300,Canada
+997,HR Manager,Human Resources,Operations,112900,Canada
+998,Senior Engineer,Engineering,Specialty Products,107000,Brazil
+999,Sales Representative,Sales,Operations,66800,Canada
+1000,Software Engineer,Engineering,Corporate,89500,United States
