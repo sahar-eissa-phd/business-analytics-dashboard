@@ -55,7 +55,13 @@ Independent calculations using the 1,000-row synthetic CSV:
 | Q3 | 110,650 |
 | Maximum | 182,400 |
 
-Department and business-unit payroll totals reconcile with the grand total. Excluding Brazil leaves 664 employees, total payroll 60,321,900, and maximum salary 175,800. The first private cloud version passed startup, filter, table, and empty-state checks. The revised visualization version is being validated privately before publication.
+Department and business-unit payroll totals reconcile with the grand total. Excluding Brazil leaves 664 employees, total payroll 60,321,900, and maximum salary 175,800. The revised private cloud version passed manual runtime checks:
+
+- All four KPI cards matched the independently calculated values; both sorted bars, histogram, and department box plots rendered correctly.
+- Excluding Brazil returned 664 employees, total payroll 60,321,900, mean salary 90,846.23, and median salary 88,950; both median-reference captions updated.
+- Employee records retained the filtered KPIs, and the adjacent summary showed the same mean and median.
+- Clearing all countries displayed the empty-selection message; Reset filters restored all 1,000 records and original statistics.
+- The public-sharing switch was confirmed off. The desktop layout was visually inspected, including both median reference lines and the table/summary layout.
 
 The original historical startup error was not independently reproduced. Public release remains subject to owner approval.
 
