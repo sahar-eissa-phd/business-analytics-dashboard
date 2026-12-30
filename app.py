@@ -9,7 +9,7 @@ import streamlit as st
 BASE_DIR = Path(__file__).resolve().parent
 DATA_PATH = BASE_DIR / 'demo_employees.csv'
 FILTERS = [('Department', 'Departments'), ('Country', 'Countries'), ('BusinessUnit', 'Business units')]
-PAYROLL = '#5CC8B7'
+PAYROLL = '#B04D91'
 HEADCOUNT = '#74A7F0'
 MEDIAN = '#F5BF63'
 PLOT_BACKGROUND = '#182335'
